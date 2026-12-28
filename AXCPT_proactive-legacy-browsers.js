@@ -21,7 +21,7 @@ const psychoJS = new PsychoJS({
 // open window:
 psychoJS.openWindow({
   fullscr: true,
-  color: new util.Color([1,1,1]),
+  color: new util.Color('#d3d3d3'),
   units: 'height',
   waitBlanking: true,
   backgroundImage: '',
